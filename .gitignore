@@ -1,0 +1,31 @@
+# Data and artifacts
+data/
+artifacts/
+catboost_info/
+reports/examples/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Development tools
+.pytest_cache/
+.ruff_cache/
+.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# IDE
+.idea/
+
+# Other
+src\avito_test_w_2026.egg-info
