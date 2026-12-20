@@ -1,11 +1,15 @@
 # Data and artifacts
 data/
 artifacts/
+artifatcs/
+*.cbm
+*.joblib
 catboost_info/
 reports/examples/
 
 # Python
 .venv/
+.venv-*/
 __pycache__/
 *.py[cod]
 *.egg-info/

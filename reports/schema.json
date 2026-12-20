@@ -1,0 +1,65 @@
+{
+  "train": {
+    "shape": [
+      3241272,
+      21
+    ],
+    "dtypes": {
+      "search_id": "string",
+      "item_id": "string",
+      "day": "float64",
+      "pctr": "float64",
+      "price": "float64",
+      "item_age_days": "float64",
+      "category": "string",
+      "location_id": "string",
+      "query": "string",
+      "title": "string",
+      "user_known": "float64",
+      "user_history_present": "float64",
+      "user_views_7d": "float64",
+      "user_item_views_7d": "float64",
+      "user_logcat_views_7d": "float64",
+      "user_item_hours_since_view": "float64",
+      "user_logcat_view_share_7d": "float64",
+      "user_logcat_hours_since_view": "float64",
+      "user_logcat_median_view_price_7d": "float64",
+      "price_vs_user_logcat_median_7d": "float64",
+      "target": "float64"
+    },
+    "memory_mb": 934.628740310669,
+    "csv_mb": 186.5025987625122,
+    "parquet_mb": 145.72096252441406
+  },
+  "test": {
+    "shape": [
+      979632,
+      20
+    ],
+    "dtypes": {
+      "search_id": "string",
+      "item_id": "string",
+      "day": "float64",
+      "pctr": "float64",
+      "price": "float64",
+      "item_age_days": "float64",
+      "category": "string",
+      "location_id": "string",
+      "query": "string",
+      "title": "string",
+      "user_known": "float64",
+      "user_history_present": "float64",
+      "user_views_7d": "float64",
+      "user_item_views_7d": "float64",
+      "user_logcat_views_7d": "float64",
+      "user_item_hours_since_view": "float64",
+      "user_logcat_view_share_7d": "float64",
+      "user_logcat_hours_since_view": "float64",
+      "user_logcat_median_view_price_7d": "float64",
+      "price_vs_user_logcat_median_7d": "float64"
+    },
+    "memory_mb": 275.85375690460205,
+    "csv_mb": 56.32622051239014,
+    "parquet_mb": 43.71180057525635
+  }
+}

@@ -1,0 +1,3 @@
+model,reference,fold,active_queries,delta,lower_95,upper_95,bootstrap_repeats
+champion_seedmix,poisson_bge_seed73,d2,5958,0.0016882983737124063,4.9459072815248435e-05,0.003382830071378499,2000
+champion_seedmix,poisson_bge_seed73,d3,5938,0.0010295971921249567,-0.0005562108135043356,0.0026284689735244426,2000

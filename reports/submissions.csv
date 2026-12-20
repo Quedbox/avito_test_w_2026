@@ -1,0 +1,3 @@
+run,file,status,public_ndcg
+champion_seedmix,artifacts/final/submission-top10.txt,prepared_not_submitted,
+blend_e5_compact,artifacts/final/backup-top10.txt,backup_not_submitted,

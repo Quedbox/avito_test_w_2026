@@ -1,0 +1,116 @@
+{
+  "champion": "champion_seedmix",
+  "members": [
+    "poisson_bge_norec",
+    "poisson_bge_seed73",
+    "poisson_bge_seed2026",
+    "multi_bge"
+  ],
+  "specification": {
+    "mode": "rank",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "folds": [
+      0.31480405151522883,
+      0.30320452893471866
+    ],
+    "ndcg": 0.3090042902249738,
+    "members": [
+      "poisson_bge_norec",
+      "poisson_bge_seed73",
+      "poisson_bge_seed2026",
+      "multi_bge"
+    ],
+    "columns": [
+      "poisson_bge_norec",
+      "poisson_bge_seed73",
+      "poisson_bge_seed2026",
+      "multi_bge"
+    ],
+    "accumulation": "ordered_sum",
+    "candidate_members": [
+      "poisson_bge_norec",
+      "poisson_bge_seed73",
+      "poisson_bge_seed2026",
+      "poisson_bge_d6",
+      "multi_bge"
+    ],
+    "constraint": "three Poisson seeds have equal weights",
+    "seconds": 21.961967400000503,
+    "trials": 43
+  },
+  "member_specs": {
+    "poisson_bge_norec": {
+      "kind": "cat_poisson",
+      "block": "bge",
+      "depth": 4,
+      "gpu": true,
+      "no_history": false,
+      "drop_recency": true,
+      "seed": 42,
+      "options": {
+        "seed": 42,
+        "learning_rate": 0.04,
+        "l2": 10.0
+      },
+      "cache_version": "v1",
+      "iterations": 1200
+    },
+    "poisson_bge_seed73": {
+      "kind": "cat_poisson",
+      "block": "bge",
+      "depth": 4,
+      "gpu": true,
+      "no_history": false,
+      "drop_recency": true,
+      "seed": 73,
+      "options": {
+        "seed": 73,
+        "learning_rate": 0.04,
+        "l2": 10.0
+      },
+      "cache_version": "v1",
+      "iteration_unit": "trees",
+      "iterations": 1200
+    },
+    "poisson_bge_seed2026": {
+      "kind": "cat_poisson",
+      "block": "bge",
+      "depth": 4,
+      "gpu": true,
+      "no_history": false,
+      "drop_recency": true,
+      "seed": 2026,
+      "options": {
+        "seed": 2026,
+        "learning_rate": 0.04,
+        "l2": 10.0
+      },
+      "cache_version": "v1",
+      "iteration_unit": "trees",
+      "iterations": 1200
+    },
+    "multi_bge": {
+      "kind": "cat_multi",
+      "block": "bge",
+      "depth": 6,
+      "gpu": true,
+      "no_history": false,
+      "drop_recency": false,
+      "seed": 42,
+      "options": {
+        "seed": 42
+      },
+      "cache_version": "v1",
+      "iteration_unit": "trees",
+      "iterations": 800
+    }
+  },
+  "frozen_utc": "2026-12-20T14:22:14.077132+00:00",
+  "holdout_policy": "Evaluate once; do not tune models or blend weights on day 4",
+  "packer_sha256": "ef7430f95e26cf49bfa2b3e3346b410b113682aaa3e2cd35d7c0bc249db5b927"
+}
